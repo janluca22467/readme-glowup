@@ -1,0 +1,4 @@
+interface:
+  display_name: "README Glow-up"
+  short_description: "Real screenshots, GIFs, badges and topics for a README that sells the project"
+  default_prompt: "Use $readme-glowup to redesign this repository's README with real screenshots, a clear structure, badges and topics."

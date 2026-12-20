@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: [macos-15, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ffmpeg
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Swift scripts compile
+        if: runner.os == 'macOS'
+        run: |
+          swiftc -typecheck skills/readme-glowup/scripts/capture_window.swift
+          swiftc -typecheck skills/readme-glowup/scripts/render_webkit.swift
+      - name: README passes its own check
+        run: python3 skills/readme-glowup/scripts/check_readme.py README.md --kind agent-skill --min medium --strict

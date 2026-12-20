@@ -1,0 +1,12 @@
+{
+  "name": "readme-glowup",
+  "description": "A skill that redesigns READMEs with real screenshots, GIFs, badges and topics",
+  "owner": { "name": "janluca22467" },
+  "plugins": [
+    {
+      "name": "readme-glowup",
+      "source": "./",
+      "description": "Real screenshots, GIFs, composed hero images, badges and topics for a README that sells the project at a glance"
+    }
+  ]
+}
