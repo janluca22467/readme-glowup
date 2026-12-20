@@ -2,6 +2,7 @@
 <p align="center">A skill for Claude Code, Codex and other coding agents that turns a plain README into one that sells your project at a glance.</p>
 <p align="center">
   <a href="https://github.com/janluca22467/readme-glowup/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/janluca22467/readme-glowup/ci.yml?style=flat&label=CI" alt="CI status"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/made%20with-Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/dependencies-none-brightgreen?style=flat" alt="No dependencies">
 </p>
@@ -109,3 +110,7 @@ The rules live in plain Markdown, so you can read and change them:
 | [structure.md](skills/readme-glowup/references/structure.md) | Section order per kind of project, the pitch, writing rules |
 | [visuals.md](skills/readme-glowup/references/visuals.md) | Capturing on macOS, iOS, web and terminal, clean demo data, GIFs, composing |
 | [badges-topics.md](skills/readme-glowup/references/badges-topics.md) | Which badges, which topics, description and social preview |
+
+## License
+
+MIT, see [LICENSE](LICENSE).
